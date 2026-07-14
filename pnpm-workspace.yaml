@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: true
+  sharp: true
+  workerd: false
+minimumReleaseAgeExclude:
+  - '@astrojs/cloudflare@14.1.3'
