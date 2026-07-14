@@ -14,13 +14,9 @@ const current: number = +Astro.url.searchParams.get("page")! || 1;
 
 const totalPages = Math.ceil(allBlogPosts.length / ARTICLES_PER_PAGE);
 
-const start = (current-1) * ARTICLES_PER_PAGE;
-const end = (current-1) * ARTICLES_PER_PAGE + ARTICLES_PER_PAGE
-const articlePage = allBlogPosts.slice(start,end);
-
-console.log(current)
-console.log(start);
-console.log(end);
+const start = (current - 1) * ARTICLES_PER_PAGE;
+const end = (current - 1) * ARTICLES_PER_PAGE + ARTICLES_PER_PAGE;
+const articlePage = allBlogPosts.slice(start, end);
 ---
 
 <MainLayout title='Articles'>
